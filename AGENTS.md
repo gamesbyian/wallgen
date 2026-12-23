@@ -64,3 +64,15 @@ Avoid reading or appending full historical research logs for a focused fix. The 
 For #557: show **independently authored source art → actual candidate PNG → measurable colour/topology/ink difference**, verify editable scene expressibility, and preserve the normal painter budget, source bytes and correction/Undo. For #653 (CLOSED): the original owner-visible typography feature passed already-demonstrated browser/source/worker/software acceptance with the disclosed shaped-straight fallback. Arbitrary complex-script glyph placement on curved baselines is optional research pending real demand; do not reopen the feature issue for it alone. For new regressions, show real text ink and selection/shaping behavior and worker/export parity before proposing fixes. Integration work only when needed: inspect live PRs and stranded work; solve demonstrable cross-lane failures, then retire the temporary role.
 
 If no real software defect remains, record the proven scope and close the software task, keeping physical Pixel Chrome/PWA, actual Android IME/TalkBack, device 19.8MP memory/thermal, authenticated backup and owner art/use decisions in the separate [release evidence ledger](docs/RELEASE-READINESS-AGENT3-2026-10-23.md). Never turn those owner-dependent tests into a permanent engineering backlog.
+
+## Agent model attribution
+
+For cross-project effectiveness comparisons, include a short footer in every agent-authored PR and issue, and in substantive PR/issue comments, reviews and existing handoffs:
+
+- `Development model: <provider and exact model/version as exposed by the runtime>`
+- `Agent session: <non-sensitive session identifier, if available>`
+- `Contributors: <known other models and their material roles, if applicable>`
+
+Use the actual runtime identifier, including the exact snapshot/version when exposed; otherwise state the known model and that the version is unavailable, or `unknown`. Never infer a model from writing style, agent name or a predecessor's identity. Preserve earlier attribution when taking over a PR and credit implementation, review, repair or integration separately. For authorized direct commits without a PR, use the same model attribution in the commit message. Never publish private session URLs, tokens or sensitive identifiers.
+
+Apply prospectively in ordinary records; no historical backfill, new reports, telemetry, CI checks or merge gates. Usage and elapsed time are separate observations: record only actual available measurements with their scope in an existing session handoff, or leave them to the owner. Do not infer progress or cost from PR counts alone.
